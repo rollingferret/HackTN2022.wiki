@@ -14,3 +14,5 @@ Stats used to identify the economic problems for single mothers in TN.
 
 
 [Tennessee child care assistance](https://www.tn.gov/humanservices/for-families/child-care-services/child-care-payment-assistance.html)
+
+[Resources for single mothers in TN](https://singlemotherguide.com/state/tennessee/)
