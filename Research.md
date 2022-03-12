@@ -1,6 +1,6 @@
 Stats used to identify the economic problems for single mothers in TN. 
 
-# THINKTENNESSEE.org 
+### THINKTENNESSEE.org 
 * income needed for economic security 
 * 3,260 One parent + one child
 * 2,548 One parent + two children
@@ -12,7 +12,7 @@ Stats used to identify the economic problems for single mothers in TN.
 * 32,374 single-father families have an annual income below 0,000.
 * 36,683 is the median income for single fathers in Tennessee
 
-* [Tennessean](https://www.tennessean.com/story/money/2019/05/14/tennessee-women-economic-security-working-mothers-maternal-leave/1142040001/)
+### [Tennessean](https://www.tennessean.com/story/money/2019/05/14/tennessee-women-economic-security-working-mothers-maternal-leave/1142040001/)
 * Nearly 55% of Tennessee women are in the workforce or seeking employment, compared to nearly 68% of men. By adding more women to the workforce, the state could add 4 billion to its gross domestic product by 2025, the report estimates.
 
 [Tennessee child care assistance](https://www.tn.gov/humanservices/for-families/child-care-services/child-care-payment-assistance.html)
