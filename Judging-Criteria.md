@@ -8,13 +8,13 @@
 * Ideally any single parent, however the focus is primarily to assist single mothers.
 
 ## What is your overall vision?
-* []
+* To help realize the user's goals by removing the roadblocks in their way.
 
 ## What is your go-to-market strategy?
 * []
 
 ## Which needs are you solving?
-* []
+* Finding appropriate childcare 
 
 ## What has been feedback on what you've created over the weekend?
 * []
