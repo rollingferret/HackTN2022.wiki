@@ -21,6 +21,8 @@
 ## What is the most painful step during your customer journey?
 * []
 
+----------------------------------------------------------------------------------------------------
+
 # Feasibility 
 
 ## How did you use your strengths and weaknesses to work together as a team?
@@ -34,6 +36,8 @@
 
 ## Which tools and technologies have you used?
 * []
+
+----------------------------------------------------------------------------------------------------
 
 # Viability
 
