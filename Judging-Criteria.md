@@ -1,0 +1,57 @@
+# Desirability
+
+## How did you identify your persona?
+* []
+
+## Who is your ideal customer?
+* []
+
+## What is your overall vision?
+* []
+
+## What is your go-to-market strategy?
+* []
+
+## Which needs are you solving?
+* []
+
+## What has been feedback on what you've created over the weekend?
+* []
+
+## What is the most painful step during your customer journey?
+* []
+
+# Feasibility 
+
+## How did you use your strengths and weaknesses to work together as a team?
+* []
+
+## What have you specifically created during the Hackathon?
+* []
+
+## What is the next step, and/resources to develop the MVP?
+* []
+
+## Which tools and technologies have you used?
+* []
+
+# Viability
+
+## What is the market size?
+* []
+
+## How will you differentiate from your competition?
+* []
+
+## What is your business model?
+* []
+
+## What will be your revenue streams?
+* []
+
+## How will you acquire customers?
+* []
+
+## How will you measure financial performance?
+* []
+
