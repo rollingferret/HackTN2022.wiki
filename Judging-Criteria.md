@@ -2,7 +2,7 @@
 
 ## How did you identify your persona?
 * As we're currently in March which is women's history month and celebrating their successes it brings to mind the struggles they also overcome on their path to success.
-* Research into families in Tennessee 
+* Research into families in Tennessee shows that the percentage of Single Moms makes up 49.3% of the community while married couples make up 41.7% and single dads make up 9%.
 
 ## Who is your ideal customer?
 * []
