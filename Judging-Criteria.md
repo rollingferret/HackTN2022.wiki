@@ -5,7 +5,7 @@
 * Research into families in Tennessee shows that the percentage of Single Moms makes up 49.3% of the community while married couples make up 41.7% and single dads make up 9%.
 
 ## Who is your ideal customer?
-* []
+* Ideally any single parent, however the focus is primarily to assist single mothers.
 
 ## What is your overall vision?
 * []
