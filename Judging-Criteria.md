@@ -14,7 +14,7 @@
 * []
 
 ## Which needs are you solving?
-* Finding appropriate childcare 
+* Finding appropriate childcare with minimal research.
 
 ## What has been feedback on what you've created over the weekend?
 * []
