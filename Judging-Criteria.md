@@ -1,7 +1,8 @@
 # Desirability 25%
 
 ## How did you identify your persona?
-* []
+* As we're currently in March which is women's history month and celebrating their successes it brings to mind the struggles they also overcome on their path to success.
+* Research into families in Tennessee 
 
 ## Who is your ideal customer?
 * []
