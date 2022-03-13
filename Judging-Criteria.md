@@ -35,7 +35,7 @@
 * We pulled an excel sheet of government licensed daycares and created a json file with the info and implemented the google api to display a map. We then iterated through the json to place markers at the coordinates of each daycare center. We also implemented geolocation and an info window that displays daycare information upon clicking a marker.
 
 ## What is the next step, and/resources to develop the MVP?
-* Refactoring, with a day to implement an api we were all familiar with, we had to choose immediate functionality. We also only worked using the frontend so adding a backend for a more secure app as well as faster performance. Finding a better alternative to the implementation of the official google maps api so that we can manipulate the data in react.
+* Refactoring, with a day to implement an api we were all familiar with, we had to choose immediate functionality. We also only worked using the frontend so adding a backend for a more secure app as well as faster performance. Finding a better alternative to the implementation of the official google maps api so that we can manipulate the data in react. In the future resources for mental health care and substance abuse recovery would be incredibly beneficial. 
 
 ## Which tools and technologies have you used?
 * Google maps api, reactjs, css, html.
